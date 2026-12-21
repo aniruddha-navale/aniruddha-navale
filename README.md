@@ -1,4 +1,4 @@
-# Hi, I'm Aniruddha
+# Hi, I'm Anirudha
 
 **Engineer working across software, data, cloud, security and space systems, based in Luxembourg.**
 
