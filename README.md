@@ -6,39 +6,39 @@ MSc Space Technologies and Business, University of Luxembourg. Cloud, data and M
 
 ## Space
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [space-gizmo-cubesat](https://github.com/aniruddha-navale/space-gizmo-cubesat) | A 1U CubeSat demonstrator that turns itself to a commanded heading with a reaction wheel. Team of two | MATLAB/Simulink, Raspberry Pi, 3D printing, Python |
-| [space-orbit-pass-predictor](https://github.com/aniruddha-navale/space-orbit-pass-predictor) | Predicts when a satellite is visible from a ground station, checked against published test cases | Python, SGP4 |
-| [space-satlink-budget](https://github.com/aniruddha-navale/space-satlink-budget) | Calculates a satellite link budget, including rain and atmospheric losses | Python, ITU-R models |
+| Project | What it does | Key result | Built with | Skills shown | Tests |
+| --- | --- | --- | --- | --- | --- |
+| [space-gizmo-cubesat](https://github.com/aniruddha-navale/space-gizmo-cubesat) | 1U CubeSat demonstrator that turns itself with a reaction wheel. Team of two | Turns to a commanded heading and holds it | Simulink, Raspberry Pi, 3D printing, Python | Attitude control, hardware integration | Lab tested |
+| [space-orbit-pass-predictor](https://github.com/aniruddha-navale/space-orbit-pass-predictor) | Predicts when a satellite is visible from a ground station | Pass times within 1 s of Skyfield | Python, SGP4 | Orbital mechanics, validation | [![CI](https://github.com/aniruddha-navale/space-orbit-pass-predictor/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/space-orbit-pass-predictor/actions/workflows/ci.yml) |
+| [space-satlink-budget](https://github.com/aniruddha-navale/space-satlink-budget) | Calculates a satellite link budget with rain and atmospheric losses | 6.25 dB margin at 99.9% availability in the Ku-band example | Python, ITU-R models | RF and satellite communications | [![CI](https://github.com/aniruddha-navale/space-satlink-budget/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/space-satlink-budget/actions/workflows/ci.yml) |
 
 ## Autonomous driving
 
 These projects run on simulated data.
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [av-sensor-fusion-tracking](https://github.com/aniruddha-navale/av-sensor-fusion-tracking) | Tracks multiple objects by combining camera, LiDAR and radar | C++17, ROS 2 |
-| [av-motion-planning-control](https://github.com/aniruddha-navale/av-motion-planning-control) | Plans a trajectory and steers a vehicle along it, comparing four controllers | C++17, Python, OSQP |
-| [av-vla-driving-agent](https://github.com/aniruddha-navale/av-vla-driving-agent) | Turns camera frames and instructions into driving actions, with a safety shield | Python, highway-env |
-| [av-radar-4d-pointcloud](https://github.com/aniruddha-navale/av-radar-4d-pointcloud) | Finds moving objects and estimates their speed from 4D radar scans | Python |
+| Project | What it does | Key result | Built with | Skills shown | Tests |
+| --- | --- | --- | --- | --- | --- |
+| [av-sensor-fusion-tracking](https://github.com/aniruddha-navale/av-sensor-fusion-tracking) | Tracks objects by combining camera, LiDAR and radar | Adding radar cuts position error by 23% | C++17, Eigen, ROS 2 | Sensor fusion, Kalman filters | [![CI](https://github.com/aniruddha-navale/av-sensor-fusion-tracking/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/av-sensor-fusion-tracking/actions/workflows/ci.yml) |
+| [av-motion-planning-control](https://github.com/aniruddha-navale/av-motion-planning-control) | Plans a path and steers a car along it, comparing four controllers | 0.8 cm RMS tracking error at 8 m/s with MPC | C++17, Python, OSQP | Motion planning, control | [![CI](https://github.com/aniruddha-navale/av-motion-planning-control/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/av-motion-planning-control/actions/workflows/ci.yml) |
+| [av-vla-driving-agent](https://github.com/aniruddha-navale/av-vla-driving-agent) | Turns camera frames and instructions into driving actions, with a safety shield | No collisions in 80 shielded runs, using a scripted model | Python, highway-env | Vision-language models, AI safety | [![CI](https://github.com/aniruddha-navale/av-vla-driving-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/av-vla-driving-agent/actions/workflows/ci.yml) |
+| [av-radar-4d-pointcloud](https://github.com/aniruddha-navale/av-radar-4d-pointcloud) | Finds moving objects and their speed in 4D radar scans | Own speed measured to 0.037 m/s | Python | Radar processing, clustering | [![CI](https://github.com/aniruddha-navale/av-radar-4d-pointcloud/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/av-radar-4d-pointcloud/actions/workflows/ci.yml) |
 
 ## Cloud and DevOps
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [cloud-satellite-pass-api](https://github.com/aniruddha-navale/cloud-satellite-pass-api) | Serves satellite pass predictions as a REST API, ready for Kubernetes on Azure | FastAPI, Docker, Helm, Terraform |
+| Project | What it does | Key result | Built with | Skills shown | Tests |
+| --- | --- | --- | --- | --- | --- |
+| [cloud-satellite-pass-api](https://github.com/aniruddha-navale/cloud-satellite-pass-api) | Serves satellite pass predictions as a REST API | Tested, scanned and validated on every push | FastAPI, Docker, Helm, Terraform | Kubernetes, Azure, CI/CD, security | [![CI](https://github.com/aniruddha-navale/cloud-satellite-pass-api/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/cloud-satellite-pass-api/actions/workflows/ci.yml) |
 
 ## Data and bio
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [bio-microbiome-diversity-workflow](https://github.com/aniruddha-navale/bio-microbiome-diversity-workflow) | Reproducible analysis of microbiome diversity on a public dataset | Python, Snakemake, Docker |
+| Project | What it does | Key result | Built with | Skills shown | Tests |
+| --- | --- | --- | --- | --- | --- |
+| [bio-microbiome-diversity-workflow](https://github.com/aniruddha-navale/bio-microbiome-diversity-workflow) | Reproducible microbiome diversity analysis on a public dataset | Shows clear differences between habitats (p = 0.001) | Python, Snakemake, Docker | Statistics, data pipelines | [![CI](https://github.com/aniruddha-navale/bio-microbiome-diversity-workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/bio-microbiome-diversity-workflow/actions/workflows/ci.yml) |
 
 ## Apps
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [speakappv7](https://github.com/aniruddha-navale/speakappv7) | Conference Q&A app: attendees scan a QR code and speak from their phone | Node.js, WebRTC, Socket.IO |
-| [SpeakAppv6](https://github.com/aniruddha-navale/SpeakAppv6) | Earlier version of SpeakApp | Node.js, WebRTC |
-| [ani](https://github.com/aniruddha-navale/ani) | Early SpeakApp prototype, built with [tusharyadav03](https://github.com/tusharyadav03) | Node.js, PostgreSQL |
+| Project | What it does | Status | Built with | Skills shown |
+| --- | --- | --- | --- | --- |
+| [speakappv7](https://github.com/aniruddha-navale/speakappv7) | Conference Q&A app: attendees scan a QR code and speak from their phone | Latest version | Node.js, WebRTC, Socket.IO | Real-time audio, full stack |
+| [SpeakAppv6](https://github.com/aniruddha-navale/SpeakAppv6) | Earlier version of SpeakApp | Replaced by v7 | Node.js, WebRTC, Socket.IO | Real-time audio, full stack |
+| [ani](https://github.com/aniruddha-navale/ani) | Early SpeakApp prototype, built with [tusharyadav03](https://github.com/tusharyadav03) | Prototype | Node.js, PostgreSQL | Databases, teamwork |
