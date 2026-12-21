@@ -1,6 +1,34 @@
-# Aniruddha Navale
+# Hi, I'm Aniruddha
 
-MSc Space Technologies and Business, University of Luxembourg. Cloud, data and ML engineering. AWS and Azure certified.
+**Cloud and DevOps engineer moving into space systems, based in Luxembourg.**
+
+- **Now:** Solutions Engineering Intern at SES, and MSc student in Space Technologies and Business at the University of Luxembourg
+- **Before:** DevOps Engineer at LTIMindtree, and satellite communications research at SnT, University of Luxembourg
+- **Certified:** AWS DevOps Engineer Professional, AWS Solutions Architect Professional, Azure DevOps Engineer Expert, Azure Administrator, Azure AI Data Scientist
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/aniruddha-navale)
+
+## Start here
+
+| [Gizmo, a CubeSat that points itself](https://github.com/aniruddha-navale/space-gizmo-cubesat) | [Satellite pass predictor](https://github.com/aniruddha-navale/space-orbit-pass-predictor) | [Motion planning for a self-driving car](https://github.com/aniruddha-navale/av-motion-planning-control) |
+| --- | --- | --- |
+| [![Gizmo CubeSat parts](https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/gizmo.jpg)](https://github.com/aniruddha-navale/space-gizmo-cubesat) | [![ISS ground track](https://github.com/aniruddha-navale/space-orbit-pass-predictor/raw/main/docs/live/ground_track.png)](https://github.com/aniruddha-navale/space-orbit-pass-predictor) | [![Planned path around obstacles](https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/planner.png)](https://github.com/aniruddha-navale/av-motion-planning-control) |
+| Reaction wheel, Raspberry Pi and Simulink in a 3D-printed 1U frame | Live ISS track, updated every day by GitHub Actions | Overtakes parked and slow cars in simulation |
+
+**Hiring for cloud or DevOps?** See [cloud-satellite-pass-api](https://github.com/aniruddha-navale/cloud-satellite-pass-api): FastAPI, Docker, Helm and Terraform for Azure Kubernetes.
+
+**Hiring for security?** See [security-engineer-challenge](https://github.com/aniruddha-navale/security-engineer-challenge): detection as code for leaked card data.
+
+## Skills
+
+| Area | Tools |
+| --- | --- |
+| Cloud | AWS, Azure |
+| DevOps | Kubernetes, Docker, Terraform, Ansible, Helm, GitHub Actions, GitLab CI/CD |
+| Monitoring | Prometheus, Grafana, ELK Stack, OpenTelemetry |
+| Programming | Python, Bash, C++, MATLAB/Simulink |
+| Space | Link budgets, orbit prediction, attitude control, satellite communications |
+
+# All projects
 
 **Jump to:** [Space](#space) | [Autonomous driving](#autonomous-driving) | [Cloud and DevOps](#cloud-and-devops) | [Cybersecurity](#cybersecurity) | [Data and bio](#data-and-bio) | [Apps](#apps)
 
