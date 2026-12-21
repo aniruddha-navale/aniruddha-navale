@@ -2,7 +2,7 @@
 
 MSc Space Technologies and Business, University of Luxembourg. Cloud, data and ML engineering. AWS and Azure certified.
 
-**Jump to:** [Space](#space) | [Autonomous driving](#autonomous-driving) | [Cloud and DevOps](#cloud-and-devops) | [Data and bio](#data-and-bio) | [Apps](#apps)
+**Jump to:** [Space](#space) | [Autonomous driving](#autonomous-driving) | [Cloud and DevOps](#cloud-and-devops) | [Cybersecurity](#cybersecurity) | [Data and bio](#data-and-bio) | [Apps](#apps)
 
 ## Space
 
@@ -28,6 +28,12 @@ These projects run on simulated data.
 | Project | What it does | Key result | Built with | Skills shown | Tests |
 | --- | --- | --- | --- | --- | --- |
 | [cloud-satellite-pass-api](https://github.com/aniruddha-navale/cloud-satellite-pass-api) | Serves satellite pass predictions as a REST API | Tested, scanned and validated on every push | FastAPI, Docker, Helm, Terraform | Kubernetes, Azure, CI/CD, security | [![CI](https://github.com/aniruddha-navale/cloud-satellite-pass-api/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aniruddha-navale/cloud-satellite-pass-api/actions/workflows/ci.yml) |
+
+## Cybersecurity
+
+| Project | What it does | Key result | Built with | Skills shown | Tests |
+| --- | --- | --- | --- | --- | --- |
+| [security-engineer-challenge](https://github.com/aniruddha-navale/security-engineer-challenge) | Finds payment card numbers leaked into application logs and sends masked alerts | One alert per leak instead of one per log line | Python, YAML, Buildkite | Detection engineering, PCI DSS, MITRE ATT&CK | [![CI](https://github.com/aniruddha-navale/security-engineer-challenge/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aniruddha-navale/security-engineer-challenge/actions/workflows/ci.yml) |
 
 ## Data and bio
 
