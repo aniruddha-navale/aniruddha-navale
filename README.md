@@ -8,6 +8,7 @@ MSc Space Technologies and Business, University of Luxembourg. Cloud, data and M
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [space-gizmo-cubesat](https://github.com/aniruddha-navale/space-gizmo-cubesat) | A 1U CubeSat demonstrator that turns itself to a commanded heading with a reaction wheel. Team of two | MATLAB/Simulink, Raspberry Pi, 3D printing, Python |
 | [space-orbit-pass-predictor](https://github.com/aniruddha-navale/space-orbit-pass-predictor) | Predicts when a satellite is visible from a ground station, checked against published test cases | Python, SGP4 |
 | [space-satlink-budget](https://github.com/aniruddha-navale/space-satlink-budget) | Calculates a satellite link budget, including rain and atmospheric losses | Python, ITU-R models |
 
