@@ -3,7 +3,7 @@
 **Cloud and DevOps engineer moving into space systems, based in Luxembourg.**
 
 - **Now:** Solutions Engineering Intern at SES, and MSc student in Space Technologies and Business at the University of Luxembourg
-- **Before:** DevOps Engineer at LTIMindtree, and satellite communications research at SnT, University of Luxembourg
+- **Before:** DevOps Engineer at LTIMindtree, then a research internship at SnT, University of Luxembourg, on machine learning for satellite signal processing and attitude determination
 - **Certified:** AWS DevOps Engineer Professional, AWS Solutions Architect Professional, Azure DevOps Engineer Expert, Azure Administrator, Azure AI Data Scientist
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/aniruddha-navale)
 
@@ -11,8 +11,8 @@
 
 | [Gizmo, a CubeSat that points itself](https://github.com/aniruddha-navale/space-gizmo-cubesat) | [Satellite pass predictor](https://github.com/aniruddha-navale/space-orbit-pass-predictor) | [Motion planning for a self-driving car](https://github.com/aniruddha-navale/av-motion-planning-control) |
 | --- | --- | --- |
-| [![Gizmo CubeSat parts](https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/gizmo.jpg)](https://github.com/aniruddha-navale/space-gizmo-cubesat) | [![ISS ground track](https://github.com/aniruddha-navale/space-orbit-pass-predictor/raw/main/docs/live/ground_track.png)](https://github.com/aniruddha-navale/space-orbit-pass-predictor) | [![Planned path around obstacles](https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/planner.png)](https://github.com/aniruddha-navale/av-motion-planning-control) |
-| Reaction wheel, Raspberry Pi and Simulink in a 3D-printed 1U frame | Live ISS track, updated every day by GitHub Actions | Overtakes parked and slow cars in simulation |
+| <a href="https://github.com/aniruddha-navale/space-gizmo-cubesat"><img src="https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/gizmo.jpg" alt="Gizmo CubeSat parts" width="270"></a> | <a href="https://github.com/aniruddha-navale/space-orbit-pass-predictor"><img src="https://github.com/aniruddha-navale/space-orbit-pass-predictor/raw/main/docs/live/ground_track.png" alt="ISS ground track" width="270"></a> | <a href="https://github.com/aniruddha-navale/av-motion-planning-control"><img src="https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/planner.png" alt="Planned path around obstacles" width="270"></a> |
+| Reaction wheel, Raspberry Pi and Simulink in a 3D-printed 1U frame. Built by a team of two | Live ISS track, updated every day by GitHub Actions | Overtakes parked and slow cars in simulation |
 
 **Hiring for cloud or DevOps?** See [cloud-satellite-pass-api](https://github.com/aniruddha-navale/cloud-satellite-pass-api): FastAPI, Docker, Helm and Terraform for Azure Kubernetes.
 
