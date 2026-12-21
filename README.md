@@ -9,10 +9,13 @@
 
 ## Start here
 
-| [Gizmo, a CubeSat that points itself](https://github.com/aniruddha-navale/space-gizmo-cubesat) | [Satellite pass predictor](https://github.com/aniruddha-navale/space-orbit-pass-predictor) | [Motion planning for a self-driving car](https://github.com/aniruddha-navale/av-motion-planning-control) |
-| --- | --- | --- |
-| <a href="https://github.com/aniruddha-navale/space-gizmo-cubesat"><img src="https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/gizmo.jpg" alt="Gizmo CubeSat parts" width="270"></a> | <a href="https://github.com/aniruddha-navale/space-orbit-pass-predictor"><img src="https://github.com/aniruddha-navale/space-orbit-pass-predictor/raw/main/docs/live/ground_track.png" alt="ISS ground track" width="270"></a> | <a href="https://github.com/aniruddha-navale/av-motion-planning-control"><img src="https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/planner.png" alt="Planned path around obstacles" width="270"></a> |
-| Reaction wheel, Raspberry Pi and Simulink in a 3D-printed 1U frame. Built by a team of two | Live ISS track, updated every day by GitHub Actions | Overtakes parked and slow cars in simulation |
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/aniruddha-navale/space-gizmo-cubesat"><img src="https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/gizmo.jpg" alt="Gizmo CubeSat parts on a lab bench" width="100%"></a><br><b><a href="https://github.com/aniruddha-navale/space-gizmo-cubesat">Gizmo, a CubeSat that points itself</a></b><br>Reaction wheel, Raspberry Pi and Simulink in a 3D-printed 1U frame. Built by a team of two</td>
+<td width="33%" valign="top"><a href="https://github.com/aniruddha-navale/space-orbit-pass-predictor"><img src="https://github.com/aniruddha-navale/space-orbit-pass-predictor/raw/main/docs/live/ground_track.png" alt="Map of the ISS ground track" width="100%"></a><br><b><a href="https://github.com/aniruddha-navale/space-orbit-pass-predictor">Satellite pass predictor</a></b><br>ISS track over Luxembourg, refreshed every day by GitHub Actions</td>
+<td width="33%" valign="top"><a href="https://github.com/aniruddha-navale/av-motion-planning-control"><img src="https://github.com/aniruddha-navale/aniruddha-navale/raw/main/assets/car-path.png" alt="Planned path around parked and slow cars" width="100%"></a><br><b><a href="https://github.com/aniruddha-navale/av-motion-planning-control">Motion planning for a car</a></b><br>Overtakes parked and slow cars in simulation</td>
+</tr>
+</table>
 
 **Hiring for cloud or DevOps?** See [cloud-satellite-pass-api](https://github.com/aniruddha-navale/cloud-satellite-pass-api): FastAPI, Docker, Helm and Terraform for Azure Kubernetes.
 
