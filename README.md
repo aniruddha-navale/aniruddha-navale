@@ -1,10 +1,10 @@
 # Hi, I'm Aniruddha
 
-**Cloud and DevOps engineer moving into space systems, based in Luxembourg.**
+**Engineer working across software, data, cloud, security and space systems, based in Luxembourg.**
 
 - **Now:** Solutions Engineering Intern at SES, and MSc student in Space Technologies and Business at the University of Luxembourg
 - **Before:** Engineer at LTIMindtree, then a research internship at SnT, University of Luxembourg, on machine learning for satellite signal processing and attitude determination
-- **Certified:** AWS DevOps Engineer Professional, AWS Solutions Architect Professional, Azure DevOps Engineer Expert, Azure Administrator, Azure AI Data Scientist
+- **Certified:** AWS (Professional), Microsoft Azure (Expert, including AI and data science), ServiceNow (Foundations)
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/aniruddha-navale)
 
 ## Start here
@@ -17,19 +17,28 @@
 </tr>
 </table>
 
-**Hiring for cloud or DevOps?** See [cloud-satellite-pass-api](https://github.com/aniruddha-navale/cloud-satellite-pass-api): FastAPI, Docker, Helm and Terraform for Azure Kubernetes.
+## Pick your field
 
-**Hiring for security?** See [security-engineer-challenge](https://github.com/aniruddha-navale/security-engineer-challenge): detection as code for leaked card data.
+| If you are hiring for | Look at |
+| --- | --- |
+| Space and satellite systems | [space-gizmo-cubesat](https://github.com/aniruddha-navale/space-gizmo-cubesat), [space-satlink-budget](https://github.com/aniruddha-navale/space-satlink-budget) |
+| Robotics and autonomous driving | [av-sensor-fusion-tracking](https://github.com/aniruddha-navale/av-sensor-fusion-tracking), [av-vla-driving-agent](https://github.com/aniruddha-navale/av-vla-driving-agent) |
+| Data and research | [bio-microbiome-diversity-workflow](https://github.com/aniruddha-navale/bio-microbiome-diversity-workflow), [av-radar-4d-pointcloud](https://github.com/aniruddha-navale/av-radar-4d-pointcloud) |
+| Software and web | [speakappv7](https://github.com/aniruddha-navale/speakappv7), [cloud-satellite-pass-api](https://github.com/aniruddha-navale/cloud-satellite-pass-api) |
+| Security | [security-engineer-challenge](https://github.com/aniruddha-navale/security-engineer-challenge) |
+| Cloud and platform | [cloud-satellite-pass-api](https://github.com/aniruddha-navale/cloud-satellite-pass-api) |
 
 ## Skills
 
 | Area | Tools |
 | --- | --- |
-| Cloud | AWS, Azure |
-| DevOps | Kubernetes, Docker, Terraform, Ansible, Helm, GitHub Actions, GitLab CI/CD |
-| Monitoring | Prometheus, Grafana, ELK Stack, OpenTelemetry |
-| Programming | Python, Bash, C++, MATLAB/Simulink |
-| Space | Link budgets, orbit prediction, attitude control, satellite communications |
+| Programming | Python, C++, JavaScript, SQL, Bash, MATLAB/Simulink |
+| Data and AI | pandas, NumPy, SciPy, scikit-learn, Snakemake, Power BI |
+| Space and robotics | Orbit prediction, link budgets, attitude control, sensor fusion, ROS 2 |
+| Software | REST APIs, FastAPI, Node.js, PostgreSQL, automated testing |
+| Cloud and infrastructure | AWS, Azure, Docker, Kubernetes, Terraform, Linux |
+| Security | Detection engineering, identity and access management, Splunk |
+| IT and business tools | ServiceNow, Jira, Confluence, Power Automate |
 
 # All projects
 
