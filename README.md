@@ -1,6 +1,6 @@
 # Hi, I'm Anirudha
 
-**Engineer working across software, data, cloud, security and space systems, based in Luxembourg.**
+**Platform Engineer in Luxembourg, moving into space systems.**
 
 - **Now:** Solutions Engineering Intern at SES, and MSc student in Space Technologies and Business at the University of Luxembourg
 - **Before:** Engineer at LTIMindtree, then a research internship at SnT, University of Luxembourg, on machine learning for satellite signal processing and attitude determination
