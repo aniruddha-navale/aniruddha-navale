@@ -5,6 +5,7 @@
 - **Now:** Solutions Engineering Intern at SES, and MSc student in Space Technologies and Business at the University of Luxembourg
 - **Before:** Engineer at LTIMindtree, then a research internship at SnT, University of Luxembourg, on machine learning for satellite signal processing and attitude determination
 - **Certified:** AWS (Professional), Microsoft Azure (Expert, including AI and data science), ServiceNow (Foundations)
+- **Website:** [aniruddha-navale.github.io](https://aniruddha-navale.github.io)
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/aniruddha-navale)
 
 ## Start here
