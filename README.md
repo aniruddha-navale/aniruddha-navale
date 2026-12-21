@@ -3,7 +3,7 @@
 **Cloud and DevOps engineer moving into space systems, based in Luxembourg.**
 
 - **Now:** Solutions Engineering Intern at SES, and MSc student in Space Technologies and Business at the University of Luxembourg
-- **Before:** DevOps Engineer at LTIMindtree, then a research internship at SnT, University of Luxembourg, on machine learning for satellite signal processing and attitude determination
+- **Before:** Engineer at LTIMindtree, then a research internship at SnT, University of Luxembourg, on machine learning for satellite signal processing and attitude determination
 - **Certified:** AWS DevOps Engineer Professional, AWS Solutions Architect Professional, Azure DevOps Engineer Expert, Azure Administrator, Azure AI Data Scientist
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/aniruddha-navale)
 
